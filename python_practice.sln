@@ -1,0 +1,30 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "python_practice", "python_practice\python_practice.pyproj", "{27AC87AB-19DF-44AA-9CCD-89B34615CCC8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Files", "Files", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		..\..\..\Downloads\sales_data_sample.csv = ..\..\..\Downloads\sales_data_sample.csv
+		..\..\..\Downloads\SampleSuperstore.xlsx = ..\..\..\Downloads\SampleSuperstore.xlsx
+		..\..\..\Downloads\sample_Data.json = ..\..\..\Downloads\sample_Data.json
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{27AC87AB-19DF-44AA-9CCD-89B34615CCC8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{27AC87AB-19DF-44AA-9CCD-89B34615CCC8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1AFB3D82-399F-43F5-87D1-FFF5ADB092DE}
+	EndGlobalSection
+EndGlobal
